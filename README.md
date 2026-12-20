@@ -1,14 +1,14 @@
 # Hi there 👋 I'm Mayet Bekele Sharew
 
-🎓 MSc Student in **Computer Vision and Robotics (VIBOT)** at **Université Bourgogne Europe, France**
-💻 Software Engineer with 4+ years of experience in enterprise software development
+🎓 **Computer Vision & Robotics Engineer** | ROS 2 • SLAM • Deep Learning
+💻 4+ years of experience in enterprise software engineering, currently completing an MSc (VIBOT) at **Université Bourgogne Europe, France**
 🤖 Passionate about Computer Vision, Robotics, SLAM, and Physical AI systems
 
 ---
 
 ## 🚀 About Me
 
-I am a Computer Vision and Robotics student at Université Bourgogne Europe, France, with a strong background in Software Engineering and enterprise application development.
+I am a Computer Vision & Robotics Engineer with 4+ years of experience in enterprise software engineering, currently completing an MSc (VIBOT) at Université Bourgogne Europe, France.
 
 My experience combines:
 
